@@ -1,0 +1,18 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="181 134 77 434" width="77" height="434">
+	<defs>
+		<linearGradient id="lp-hero-gradient" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#cf3439"/>
+			<stop offset="0.48" stop-color="#a3161a"/>
+			<stop offset="1" stop-color="#781012"/>
+		</linearGradient>
+		<linearGradient id="gold-border-gradient" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#fff0a3"/>
+			<stop offset="0.5" stop-color="#d49c16"/>
+			<stop offset="1" stop-color="#ffd966"/>
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill: url(#lp-hero-gradient); stroke: url(#gold-border-gradient); stroke-width: 2; stroke-linejoin: round }
+	</style>
+	<path id="Color Fill 1" class="s0" d="m208.02 134.71c0 0-0.02 47.68-0.02 86 0 38.33 49.58 51 49.58 83.8 0 12.34-1.06 52.02-1.06 106.01 0 25.55-48.52 41.06-48.44 67.13 0.21 66.95 0 90.06 0 90.06h-27.09v-432.48z"/>
+</svg>

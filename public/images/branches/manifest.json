@@ -1,0 +1,1283 @@
+{
+  "AGPL001": {
+    "address": "1 st floor, santhosh pan paradise and juices building, Queens Rd, opposite to St xaviers college, Swamy Shivanandapuram, Shivaji Nagar, Bengaluru, Karnataka 560052",
+    "fetchedAt": "2026-08-26T13:12:58.894Z",
+    "image": "/images/branches/agpl001.webp",
+    "placeId": "ChIJUbe0pWcWrjsRe-bPcmrbKpk",
+    "placeName": "Attica Gold Company - Queens Road Branch"
+  },
+  "AGPL002": {
+    "address": "14/1, Anand Chambers, 3rd Floor, Elephant Rock Road, Landmark-South End Circle Petrol Bunk, Jaya Nagar 1st Block, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
+    "fetchedAt": "2026-08-26T13:14:43.466Z",
+    "image": "/images/branches/agpl002.webp",
+    "placeId": "ChIJPUbq6JYVrjsRNSZ9Aq9odVE",
+    "placeName": "Attica Gold Company - Gold Buyers In Jayanagar Bangalore"
+  },
+  "AGPL003": {
+    "address": "353/1, 2nd Floor, 10th Cross, Sampige Rd, above Lenskart Showroom, West, Malleshwaram, Bengaluru, Karnataka 560003",
+    "fetchedAt": "2026-08-26T13:14:45.066Z",
+    "image": "/images/branches/agpl003.webp",
+    "placeId": "ChIJh7isHmwXrjsRY6mTidPQ5sE",
+    "placeName": "Attica Gold Company - Gold Buyers In Malleswaram Bangalore"
+  },
+  "AGPL004": {
+    "address": "12, Anu Arcade, 2nd Floor KFC Signal, Chinmaya Mission Hospital Rd, above Sangeeta Mobiles, near Yamaha Showroom, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+    "fetchedAt": "2026-08-26T13:14:46.607Z",
+    "image": "/images/branches/agpl004.webp",
+    "placeId": "ChIJW0NLzkgXrjsR8W55_zuFuJs",
+    "placeName": "Attica Gold Company - Gold Buyers In Indiranagar Bangalore"
+  },
+  "AGPL005": {
+    "address": "No 10 to 14, 2nd Floor, Royal Crown Building, Ashoka Rd, opp. Clock Tower Road, above Bank of India, Lashkar Mohalla, Mandi Mohalla, Mysuru, Karnataka 570001",
+    "fetchedAt": "2026-08-26T13:15:44.840Z",
+    "image": "/images/branches/agpl005.webp",
+    "placeId": "ChIJL2AxsBNwrzsRhej7xUJssSg",
+    "placeName": "Attica Gold Company - Gold Buyers In Mysore"
+  },
+  "AGPL006": {
+    "address": "1st Floor, Samyukta Karnataka Building, Koppikar Rd, Dajiban Peth, Kamaripeth, New Hubli, Hubballi, Karnataka 580028",
+    "fetchedAt": "2026-08-26T13:15:45.962Z",
+    "image": "/images/branches/agpl006.webp",
+    "placeId": "ChIJ5YOvu0LXuDsRFGB8UOktfyU",
+    "placeName": "Attica Gold Company - Gold Buyers In Hubli"
+  },
+  "AGPL007": {
+    "address": "1-30, 1st Floor, Ashaktha Poshaks Trust ( Reg P.B Road, Old, Bus stand, KB Extension, Davangere, Karnataka 577002",
+    "fetchedAt": "2026-08-26T13:15:46.646Z",
+    "image": "/images/branches/agpl007.webp",
+    "placeId": "ChIJD4SVVp8lujsRL8NTiHnwAIY",
+    "placeName": "Attica Gold Company - Gold Buyers In Davanagere"
+  },
+  "AGPL008": {
+    "address": "224/y, 100ft Ring Road, Before Paradise Premium Restaurant, 2nd Main Rd, 7th Block, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
+    "fetchedAt": "2026-08-26T13:15:47.699Z",
+    "image": "/images/branches/agpl008.webp",
+    "placeId": "ChIJb8ykt2Q_rjsRmLUFK6jlUW0",
+    "placeName": "Attica Gold Company - Gold Buyers In Kathriguppe Bangalore"
+  },
+  "AGPL009": {
+    "address": "1st Floor, Sitharam Complex, 71, Bannerghatta Rd, near Vishal Mega Mart, opp. INDIAN INSTITUTE OF MANAGEMENT BANGALORE, Krishnaraju Layout, Amalodbhavi Nagar, Bilekahalli, Bengaluru, Karnataka 560076",
+    "fetchedAt": "2026-08-26T13:15:48.848Z",
+    "image": "/images/branches/agpl009.webp",
+    "placeId": "ChIJXwamMS4VrjsRuB5DtumgzbQ",
+    "placeName": "Attica Gold Company - Gold Buyers In Bannerghatta Bangalore"
+  },
+  "AGPL010": {
+    "address": "51, 2nd Floor, Beside Cycle World Opp Chenakeshwar English High School Singsandra, Parapana-Agrahara, Junction, Hosa Rd, Pragathi Nagar, Electronic City, Bengaluru, Karnataka 560100",
+    "fetchedAt": "2026-08-26T13:15:50.015Z",
+    "image": "/images/branches/agpl010.webp",
+    "placeId": "ChIJuzcF51drrjsRXhwDkOoJIPk",
+    "placeName": "Attica Gold Company - Gold Buyers In Hosa Road Bangalore"
+  },
+  "AGPL011": {
+    "address": "krisha sumathi, 401.3 rd floor, Outer Ring Rd, above royal Enfield show room, next to Canara Bank, Subbaiah Reddy Colony, Aswath Nagar, Marathahalli, Bengaluru, Karnataka 560037",
+    "fetchedAt": "2026-08-26T13:15:51.256Z",
+    "image": "/images/branches/agpl011.webp",
+    "placeId": "ChIJq5INHzMSrjsRGlyIpXeTW2Q",
+    "placeName": "Attica Gold Company - Gold Buyers In Marathahalli Bangalore"
+  },
+  "AGPL012": {
+    "address": "1st Floor, Shivakumar swamiji circle, Bangalore - Honnavar Hwy, above ICICI Bank, near Vilasi Comforts, S S Circle, S.S.Puram, Tumakur, Karnataka 572103",
+    "fetchedAt": "2026-08-26T13:15:52.373Z",
+    "image": "/images/branches/agpl012.webp",
+    "placeId": "ChIJs8NDPjkssDsRfT0t1U1z_Os",
+    "placeName": "Attica Gold Company - Gold Buyers In Tumkur"
+  },
+  "AGPL015": {
+    "address": "1299, 1st Floor, Sanitary Core, Circle, next to Nokia Service Center Opp: Raymonds Showroom, Chikka Bommasandra, Yelahanka New Town, Bengaluru, Karnataka 560064",
+    "fetchedAt": "2026-08-26T13:16:02.906Z",
+    "image": "/images/branches/agpl015.webp",
+    "placeId": "ChIJx02aVWYYrjsRvZAT4KnrkGo",
+    "placeName": "Attica Gold Company - Gold Buyers In Yelahanka Bangalore"
+  },
+  "AGPL016": {
+    "address": "1st Floor, ICICI Bank ATM Building, No 1289/4, Triveni Main Rd, near Lakshmi Kalyana Mantappa, Kamla Nehru. Extension, Yeswanthpur, Bengaluru, Karnataka 560022",
+    "fetchedAt": "2026-08-26T13:16:04.439Z",
+    "image": "/images/branches/agpl016.webp",
+    "placeId": "ChIJk6t1Jo49rjsRUvMm_WkNfHY",
+    "placeName": "Attica Gold Company - Gold Buyers In Yeshwanthpur Bangalore"
+  },
+  "AGPL017": {
+    "address": "2nd Floor, Bagalur Circle, 2B, Taluk Office Rd, opposite to Krishna Temple, near Bypass circle, Hamumanthapuram, Kamaraj Colony, Hosur, Tamil Nadu 635109",
+    "fetchedAt": "2026-08-26T13:16:48.924Z",
+    "image": "/images/branches/agpl017.webp",
+    "placeId": "ChIJ___vNclwrjsR6KdowrtJdOo",
+    "placeName": "Attica Gold Company - Gold Buyers In Hosur"
+  },
+  "AGPL018": {
+    "address": "Essel Wilcon, 1st Floor, Junction, Bendoorwell, Kankanady, Mangaluru, Karnataka 575002",
+    "fetchedAt": "2026-08-26T13:16:50.058Z",
+    "image": "/images/branches/agpl018.webp",
+    "placeId": "ChIJQd8h9TNaozsRNgW3dZ7de-s",
+    "placeName": "Attica Gold Company - Gold Buyers In Mangalore"
+  },
+  "AGPL019": {
+    "address": "Ground Floor ,BH Road, KR Puram Rd, opposite to Malabar Gold and diamonds, Gandhi Bazar, KR Puram, Shivamogga, Karnataka 577201",
+    "fetchedAt": "2026-08-26T13:16:50.988Z",
+    "image": "/images/branches/agpl019.webp",
+    "placeId": "ChIJdyEbpNmouzsRAQQ_4y_cTf4",
+    "placeName": "Attica Gold Company - Gold Buyers In Shivamogga"
+  },
+  "AGPL020": {
+    "address": "No. 016, 1st Floor, Sharif Colony Next To Uday Digital Store ,N R CIRCLE, G L ARCADE, Bangalore - Mangalore Rd, Ammeer Mohalla, Hassan, Karnataka 573201",
+    "fetchedAt": "2026-08-26T13:16:51.838Z",
+    "image": "/images/branches/agpl020.webp",
+    "placeId": "ChIJIYublRdIpTsRcZSvOEzyeEw",
+    "placeName": "Attica Gold Company - Gold Buyers In Hassan"
+  },
+  "AGPL021": {
+    "address": "865, 2nd Floor, 1st Main, Kengeri Satellite Town, Kanthi Sweets &, opp. :, above Canara Bank, Stage II, Kengeri, Bengaluru, Karnataka 560060",
+    "fetchedAt": "2026-08-26T13:16:53.313Z",
+    "image": "/images/branches/agpl021.webp",
+    "placeId": "ChIJxyWpg9k-rjsR_hrS5-SthQo",
+    "placeName": "Attica Gold Company - Gold Buyers In Kengeri Bangalore"
+  },
+  "AGPL022": {
+    "address": "Shop.No.18, Ground floor, Anasuya Complex, 3-6-10, Chandra Nagar, Himayatnagar, Hyderabad, Telangana 500029",
+    "fetchedAt": "2026-08-26T13:16:55.801Z",
+    "image": "/images/branches/agpl022.webp",
+    "placeId": "ChIJNU4kQOeZyzsR5MTOKE2EEYs",
+    "placeName": "Attica Gold Company - Gold Buyers In Himayat Nagar"
+  },
+  "AGPL023": {
+    "address": "7, Ground Floor, Suryakiran Complex, Swapnalok, Near Patnic Signal, beside Soma Fabric Raymond, Kalasiguda, Secunderabad, Telangana 500003",
+    "fetchedAt": "2026-08-26T13:17:00.020Z",
+    "image": "/images/branches/agpl023.webp",
+    "placeId": "ChIJ0d1psRCayzsRrCo-D4QGMqo",
+    "placeName": "Attica Gold Company - Gold Buyers In Secunderabad"
+  },
+  "AGPL026": {
+    "address": "15/2150, Vellore - Chittoor Rd, opp. MSR movie land MSR junction, Kondamitta, Chittoor, Andhra Pradesh 517001",
+    "fetchedAt": "2026-08-26T13:17:01.555Z",
+    "image": "/images/branches/agpl026.webp",
+    "placeId": "ChIJi-rBJQNcrTsRrsO-wR9brko",
+    "placeName": "Attica Gold Company - Gold Buyers In Chittoor"
+  },
+  "AGPL027": {
+    "address": "First Surayteja Arcade 4/7 Above Big C, Brodipet, Guntur, Andhra Pradesh 522002",
+    "fetchedAt": "2026-08-26T13:17:02.786Z",
+    "image": "/images/branches/agpl027.webp",
+    "placeId": "ChIJq6qq6kJ1SjoReUC_S9KQkeI",
+    "placeName": "Attica Gold Company - Gold Buyers In Guntur"
+  },
+  "AGPL029": {
+    "address": "No.38, 1st Floor, GST Road, Jawaharlal Nehru Road, opposite Sarvana Gold Palace, Kadaperi, Tambaram, Chennai, Tamil Nadu 600045",
+    "fetchedAt": "2026-08-26T13:18:44.537Z",
+    "image": "/images/branches/agpl029.webp",
+    "placeId": "ChIJSV4lH3JfUjoRbigPqhmcoOA",
+    "placeName": "Attica Gold Company - Gold Buyers in Tambaram"
+  },
+  "AGPL028": {
+    "address": "1st Floor, Above Black Bird Showroom, JD Complex, KEB CIRCLE, near KEB Office, Kammavari Pete, Hoskote, Karnataka 562114",
+    "fetchedAt": "2026-08-26T13:19:00.584Z",
+    "image": "/images/branches/agpl028.webp",
+    "placeId": "ChIJyYwzNXkFrjsRNbx_gByDx1s",
+    "placeName": "Attica Gold Company - Gold Buyers In Hoskote"
+  },
+  "AGPL030": {
+    "address": "8/6, Bharathi Nagar, 2nd Street, 32A, N Usman Rd, Bharathy Nagar, T. Nagar, Chennai, Tamil Nadu 600017",
+    "fetchedAt": "2026-08-26T13:19:02.876Z",
+    "image": "/images/branches/agpl030.webp",
+    "placeId": "ChIJ1c_A81hmUjoRvqUq5l28_4k",
+    "placeName": "Attica Gold Company - Gold Buyers In Chennai T. Nagar"
+  },
+  "AGPL031": {
+    "address": "No 7, Srinivasan Complex, Bus Stand, Velachery Main Rd, opp. Vijaya Nagar, Sarathy Nagar, Velachery, Chennai, Tamil Nadu 600042",
+    "fetchedAt": "2026-08-26T13:19:11.308Z",
+    "image": "/images/branches/agpl031.webp",
+    "placeId": "ChIJzQexhJpdUjoRpLBh7QxTW4A",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL032": {
+    "address": "Door No 149G, 2nd Floor Avinashi Road, Hope college,peelamedu,coimbatore Landmark, opp. to Bharat petrol bunk Zimson Watch showroom upstairs, Periyar Nagar, Chitra Nagar, Hope College, Coimbatore, Tamil Nadu 641004",
+    "fetchedAt": "2026-08-26T13:19:15.187Z",
+    "image": "/images/branches/agpl032.webp",
+    "placeId": "ChIJk2YvcIZXqDsRNOj036Bp-sQ",
+    "placeName": "Attica Gold Company Gold Buyers In Coimbatore Hopes"
+  },
+  "AGPL033": {
+    "address": "Door No: 286, 287, 2nd Floor, Arasan Tower, above SR jewellery, opp. PSR Silks, Cross Cut Road, Ram Nagar, Gandhipuram, Coimbatore, Tamil Nadu 641012",
+    "fetchedAt": "2026-08-26T13:19:17.235Z",
+    "image": "/images/branches/agpl033.webp",
+    "placeId": "ChIJr_6_C_9YqDsRR2OU1sIjB2I",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL035": {
+    "address": "#129 A/2, KVK Complex, 1st floor, Krishna sweets uptairs, Signal Busstop, Near, Sathy Rd, opposite Erode, Municipal Colony, Muncipal Colony, Erode, Tamil Nadu 638003",
+    "fetchedAt": "2026-08-26T13:19:18.808Z",
+    "image": "/images/branches/agpl035.webp",
+    "placeId": "ChIJiwdWvjlvqTsRQtCqrOMfbTg",
+    "placeName": "Attica Gold Company - Gold Buyers In Erode"
+  },
+  "AGPL036": {
+    "address": "First Floor, No.22-AB, Kamarajar St, opp. Joyalukas, near IOB Bank, Thiruveethipallam, Kanchipuram, Tamil Nadu 631501",
+    "fetchedAt": "2026-08-26T13:19:20.642Z",
+    "image": "/images/branches/agpl036.webp",
+    "placeId": "ChIJP5B3QvjCUjoR3gvVh3O1NT4",
+    "placeName": "Attica Gold Company - Gold Buyers In Kanchipuram"
+  },
+  "AGPL037": {
+    "address": "19/3, 1st Floor, LM Complex, Ibaco Ice Cream Near, 100Feet Road, Ground Floor, Cotton Plazaa, Road, Sekkalai, Karaikudi, Tamil Nadu 630001",
+    "fetchedAt": "2026-08-26T13:19:21.932Z",
+    "image": "/images/branches/agpl037.webp",
+    "placeId": "ChIJO3jVjmNnADsR5iN9eFL2PCE",
+    "placeName": "Attica Gold Company - Gold Buyers In Karaikudi"
+  },
+  "AGPL038": {
+    "address": "Kovai Main Rd, opposite Deepam color lab, near ajanta ellora theater, Karur, Tamil Nadu 639002",
+    "fetchedAt": "2026-08-26T13:19:22.916Z",
+    "image": "/images/branches/agpl038.webp",
+    "placeId": "ChIJS86ojqgvqjsRvNX8lL8rZ68",
+    "placeName": "Attica Gold Company - Gold Buyers In Karur"
+  },
+  "AGPL039": {
+    "address": "First Floor, Vignesh Complex, 114A, Theni Main Rd, Tirumalai Colony, HMS Colony, Kalavasal, Madurai, Tamil Nadu 625016",
+    "fetchedAt": "2026-08-26T13:19:24.813Z",
+    "image": "/images/branches/agpl039.webp",
+    "placeId": "ChIJQYmFbkrPADsRNF4mJlDK4vc",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL041": {
+    "address": "No.250 rajendra building 1st floor, ward C, Block 6, Jawaharlal Nehru St, Heritage Town, Puducherry, 605001",
+    "fetchedAt": "2026-08-26T13:19:45.651Z",
+    "image": "/images/branches/agpl041.webp",
+    "placeId": "ChIJKzC99dVjUzoRb2lntTbcSwU",
+    "placeName": "Attica Gold Company - Gold Buyers In Pondicherry"
+  },
+  "AGPL042": {
+    "address": "216, 1st Floor, Arignar Anna Salai Malabar Gold Upstairs, Ramanathapuram, Tamil Nadu 623501",
+    "fetchedAt": "2026-08-26T13:19:46.852Z",
+    "image": "/images/branches/agpl042.webp",
+    "placeId": "ChIJg-MhdviXATsRG9HFgwEpldM",
+    "placeName": "Attica Gold Company - Gold Buyers In Ramanathapuram"
+  },
+  "AGPL043": {
+    "address": "1st Floor, VSA, Commercial Complex, near New Bus Stand Road, Veerapandiar Nagar, Swarnapuri, Salem, Tamil Nadu 636004",
+    "fetchedAt": "2026-08-26T13:19:51.906Z",
+    "image": "/images/branches/agpl043.webp",
+    "placeId": "ChIJd9PbdmrwqzsRVEJUt4u_QcU",
+    "placeName": "Attica Gold Company - Gold Buyers In Salem"
+  },
+  "AGPL044": {
+    "address": "Door No 116,16, 17, Pandiyan Complex, Sattur Rd, near Chemmanur Jewellers, Kaliappa Nagar, Sivakasi, Tamil Nadu 626123",
+    "fetchedAt": "2026-08-26T13:19:57.153Z",
+    "image": "/images/branches/agpl044.webp",
+    "placeId": "ChIJHxXtw-TOBjsR8oDCgLedeBA",
+    "placeName": "Attica Gold Company - Gold Buyers In Sivakasi"
+  },
+  "AGPL045": {
+    "address": "Raguram Complex, 1054, near Kalyan Jewellery, Rajakrisnapuram, East Ramper Town, Bus Stand, Thanjavur, Tamil Nadu 613001",
+    "fetchedAt": "2026-08-26T13:20:00.219Z",
+    "image": "/images/branches/agpl045.webp",
+    "placeId": "ChIJQ2CF-5-4qjsR58D-ntuJtr8",
+    "placeName": "Attica Gold Company - Gold Buyers In Thanjavur"
+  },
+  "AGPL046": {
+    "address": "1st Floor, SPS Building, Madurai Main Rd, near Anantham Textile, Suppan Ragavan Colony, NRT Nagar, Theni, Tamil Nadu 625531",
+    "fetchedAt": "2026-08-26T13:20:03.614Z",
+    "image": "/images/branches/agpl046.webp",
+    "placeId": "ChIJpcuVw7oUBzsRsVXu--RmquM",
+    "placeName": "Attica Gold Company - Gold Buyers In Theni"
+  },
+  "AGPL047": {
+    "address": "1/1,Bose Complex 1st floor,Madurai Road, Bus stop, near Old Junction, opp. Shanthi Street, Balabagya Nagar South, Tirunelveli Junction, Tirunelveli, Tamil Nadu 627001",
+    "fetchedAt": "2026-08-26T13:20:04.597Z",
+    "image": "/images/branches/agpl047.webp",
+    "placeId": "ChIJW2RbsPIRBDsRWfkmvPjz2Qc",
+    "placeName": "Attica Gold Company - Gold Buyers In Tirunelveli"
+  },
+  "AGPL048": {
+    "address": "No 18, P R S Tower, Kumaran Rd, near Siva Textiles, Kannipiran Colony, Binny Compound, Tiruppur, Tamil Nadu 641601",
+    "fetchedAt": "2026-08-26T13:20:07.010Z",
+    "image": "/images/branches/agpl048.webp",
+    "placeId": "ChIJQQAAACQEqTsRVbr8OfE7kjI",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL049": {
+    "address": "st floor, Bharath Shopping Mall, 2/50 1, opposite to Government Hospital, Puthur, Tennur, Tiruchirappalli, Tamil Nadu 620017",
+    "fetchedAt": "2026-08-26T13:20:09.238Z",
+    "image": "/images/branches/agpl049.webp",
+    "placeId": "ChIJMxtsCg_1qjsRMuBqovcudTw",
+    "placeName": "Attica Gold Company - Gold Buyers In Trichy"
+  },
+  "AGPL051": {
+    "address": "2nd Floor, Jos Alukkas Building, 19, Katpadi Rd, near Pachaiappa's Silk, Thottapalayam, Vellore, Tamil Nadu 632004",
+    "fetchedAt": "2026-08-26T13:20:15.594Z",
+    "image": "/images/branches/agpl051.webp",
+    "placeId": "ChIJMdud7pU4rTsRYSSC1vLfPM4",
+    "placeName": "Attica Gold Company - Gold Buyers In Vellore"
+  },
+  "AGPL053": {
+    "address": "10 New No : 247 Kariyannapalya, 2nd Cross, 1st Floor 3rd Main Road, Hennur Main Rd, above Airtel Express Land Mark, opposite to Amruth Theatre, St Thomas Town, Kariyannapalya, Lingarajapuram, Bengaluru, Karnataka 560084",
+    "fetchedAt": "2026-08-26T13:20:27.966Z",
+    "image": "/images/branches/agpl053.webp",
+    "placeId": "ChIJXxLM7eEWrjsRhyJSZ7WKznU",
+    "placeName": "Attica Gold Company - Gold Buyers In Lingarajapuram Bangalore"
+  },
+  "AGPL054": {
+    "address": "Shop No 16, 1st Floor, Doshi Garden Mall 16, Ground floor, Bus Depot, Arcot Rd, opp. Vadapalani, Ottagapalayam, Kannika Puram, Vadapalani, Chennai, Tamil Nadu 600026",
+    "fetchedAt": "2026-08-26T13:20:33.246Z",
+    "image": "/images/branches/agpl054.webp",
+    "placeId": "ChIJR-ZGVMJmUjoRTaRVdhKyo0Y",
+    "placeName": "Attica Gold Company - Gold Buyers in Vadapalani"
+  },
+  "AGPL055": {
+    "address": "No. F-22, 1st Floor, Abirami Mega Mall, BLOCK-B, Purasaivakkam High Rd, opp. Chennai, Kilpauk, Chennai, Tamil Nadu 600010",
+    "fetchedAt": "2026-08-26T13:20:38.419Z",
+    "image": "/images/branches/agpl055.webp",
+    "placeId": "ChIJiYgLQNllUjoRVrS_PgyDGYE",
+    "placeName": "Attica Gold Company - Gold Buyers in Purasawalkam"
+  },
+  "AGPL056": {
+    "address": "115, 65, Madras Thiruvallur High Rd, near Vasantha & Co, Gopal Nagar, Padi, Chennai, Tamil Nadu 600050",
+    "fetchedAt": "2026-08-26T13:20:44.248Z",
+    "image": "/images/branches/agpl056.webp",
+    "placeId": "ChIJ0U7h7vRjUjoRe2ecJzElR5M",
+    "placeName": "Attica Gold Company - Gold Buyers in Padi"
+  },
+  "AGPL057": {
+    "address": "No.628, Above Ootada mane family restaurant NH 4TH Main Road Cross Road, opp. to Bharathi chithramandir, Chokkasandra, Jalahalli, Bengaluru, Karnataka 560057",
+    "fetchedAt": "2026-08-26T13:20:50.583Z",
+    "image": "/images/branches/agpl057.webp",
+    "placeId": "ChIJjScdECc9rjsRALBFXpy31i0",
+    "placeName": "Attica Gold Company - Gold Buyers In Jalahalli Bangalore"
+  },
+  "AGPL058": {
+    "address": "Opp: Karavali Hotel, Mahadeshwara Complex, 12/1 Sri, Magadi Main Rd, below Manappuram Finance, Anjana Nagar, Sunkadakatte, Bengaluru, Karnataka 560091",
+    "fetchedAt": "2026-08-26T13:20:54.717Z",
+    "image": "/images/branches/agpl058.webp",
+    "placeId": "ChIJa6atvWw8rjsRIHKkYl_fgFo",
+    "placeName": "Attica Gold Company - Gold Buyers In Sunkadakatte Bangalore"
+  },
+  "AGPL059": {
+    "address": "Ground Floor, MB Rd, opposite to Apollo Pharmacy, near Santhe Gate, Doddapet, Kolar, Karnataka 563101",
+    "fetchedAt": "2026-08-26T13:20:56.109Z",
+    "image": "/images/branches/agpl059.webp",
+    "placeId": "ChIJdf1ovo3wrTsRHowjB-Q0lN8",
+    "placeName": "Attica Gold Company - Gold Buyers in Kolar"
+  },
+  "AGPL060": {
+    "address": "First Floor, 15-1, Subash Rd, beside HP petrol bunk, near Raghuveera towers, Kamalanagar, Anantapur, Andhra Pradesh 515001",
+    "fetchedAt": "2026-08-26T13:21:08.554Z",
+    "image": "/images/branches/agpl060.webp",
+    "placeId": "ChIJU1KwqqpLsTsRJT5lpNZFJ2M",
+    "placeName": "Attica Gold Company - Gold Buyers in Ananthapur"
+  },
+  "AGPL061": {
+    "address": "37/1-70, 2nd floor Leftside VI Showroom, Vijayawada Rd, opp. gateway hotel, beside Rangoli, Beside Balaji Towers, Labbipet, Vijayawada, Andhra Pradesh 520010",
+    "fetchedAt": "2026-08-26T13:21:12.509Z",
+    "image": "/images/branches/agpl061.webp",
+    "placeId": "ChIJD6rxdK_6NToRoKiCotKbBb8",
+    "placeName": "Attica Gold Company - Gold Buyers In Vijayawada"
+  },
+  "AGPL063": {
+    "address": "Shaymala Center, 5-75/1, Main Rd, beside Srikesh Resturant, Tyagaraja Nagar, Rajamahendravaram, Andhra Pradesh 533101",
+    "fetchedAt": "2026-08-26T13:21:14.067Z",
+    "image": "/images/branches/agpl063.webp",
+    "placeId": "ChIJRUp3aHekNzoRU0uhWuAM0e4",
+    "placeName": "Attica Gold Company - Gold Buyers In Rajahmundry"
+  },
+  "AGPL064": {
+    "address": "24-6-322, GMT Road, beside Hotel Minerva Grand, Saraswathi Nagar, Ambedkar Nagar, Nellore, Andhra Pradesh 524003",
+    "fetchedAt": "2026-08-26T13:21:16.300Z",
+    "image": "/images/branches/agpl064.webp",
+    "placeId": "ChIJlRrRKinzTDoRcUlMEPG7QyA",
+    "placeName": "Attica Gold Company - Gold Buyers In Nellore"
+  },
+  "AGPL065": {
+    "address": "Saivinayaka Plaza, 10-50-11/2, Ramnagar, Near Care Hospital, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002",
+    "fetchedAt": "2026-08-26T13:21:17.238Z",
+    "image": "/images/branches/agpl065.webp",
+    "placeId": "ChIJa8KYXRVDOToRdQNp-5DdaH0",
+    "placeName": "Attica Gold Company - Gold Buyers In Visakhapatnam"
+  },
+  "AGPL066": {
+    "address": "2-7-873/874, 1 st Floor, beside Venkateshwara Theater, near Maharaja Sweet House, Mukarampura, Karimnagar, Telangana 505001",
+    "fetchedAt": "2026-08-26T13:21:18.178Z",
+    "image": "/images/branches/agpl066.webp",
+    "placeId": "ChIJp6QdyxXZzDsRWZ1TTr65MwA",
+    "placeName": "Attica Gold Company - Gold Buyers In Karimnagar"
+  },
+  "AGPL067": {
+    "address": "1 st, next to Fashion House, opp. to Unlimited Shopping Mall, Mancherial, Telangana 504208",
+    "fetchedAt": "2026-08-26T13:21:23.408Z",
+    "image": "/images/branches/agpl067.webp",
+    "placeId": "ChIJVXHKXa2SzDsReytvz0PlOoA",
+    "placeName": "Attica Gold Company - Gold Buyers In Mancherial"
+  },
+  "AGPL068": {
+    "address": "#9-8-77/1, Opposite Karur Vyshya Bank, JPN Road Nirmala Mall, Old Laksmi Takies, Charbowli, Girmajipet, Warangal, Telangana 506002",
+    "fetchedAt": "2026-08-26T13:21:24.956Z",
+    "image": "/images/branches/agpl068.webp",
+    "placeId": "ChIJ6aXSliJFMzoR5w8nC1IFf0E",
+    "placeName": "Attica Gold Company - Gold Buyers In Warangal"
+  },
+  "AGPL069": {
+    "address": "Siddik Complex, 11-2-23, Wyra Rd, near Congress Party Office, beside Khazana Jewellery, Balaji Nagar, Khammam, Telangana 507001",
+    "fetchedAt": "2026-08-26T13:22:56.556Z",
+    "image": "/images/branches/agpl069.webp",
+    "placeId": "ChIJea-J2sxZNDoRL83VzyM6m80",
+    "placeName": "Attica Gold Company - Gold Buyers In Khammam"
+  },
+  "AGPL071": {
+    "address": "16-9-4, PP Rd, beside Annapurna Theatre, near New Bus Stand, Somavaram, Gandhinagar, Bhimavaram, Andhra Pradesh 534201",
+    "fetchedAt": "2026-08-26T13:23:00.356Z",
+    "image": "/images/branches/agpl071.webp",
+    "placeId": "ChIJpQPEqq7SNzoR_YMxyDPzezA",
+    "placeName": "Attica Gold Company - Gold Buyers In Bhimavaram"
+  },
+  "AGPL072": {
+    "address": "19-8-85/1B, Ground Floor, Opposite 5Star Chicken, Annamayya Circle Bustop, near Appolo Medical Pharmacy, Bairagi patteda, Tirupati, Andhra Pradesh 517501",
+    "fetchedAt": "2026-08-26T13:23:01.733Z",
+    "image": "/images/branches/agpl072.webp",
+    "placeId": "ChIJT1FoOwxLTToR6fXiZdKw0DE",
+    "placeName": "Attica Gold Company - Gold Buyers In Tirupati"
+  },
+  "AGPL076": {
+    "address": "Sheri Ramulu Complex, Police Station, above ICICI & HDFC BANK, opp. Kukatpally, Shanthi Nagar, Kukatpally, Hyderabad, Telangana 500072",
+    "fetchedAt": "2026-08-26T13:23:02.723Z",
+    "image": "/images/branches/agpl076.webp",
+    "placeId": "ChIJq6raqc6TyzsRZXESmlQ9g9g",
+    "placeName": "Attica Gold Company - Gold Buyers in Kukatpally"
+  },
+  "AGPL078": {
+    "address": "H no 3-4, 2nd floor chaithanyapuri main road beside khazana jewellery opp Lalitha jewellery metro pillar no 1559, Millenium Residency, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060",
+    "fetchedAt": "2026-08-26T13:23:03.850Z",
+    "image": "/images/branches/agpl078.webp",
+    "placeId": "ChIJz-XmLeSYyzsRMFFYZE022Q0",
+    "placeName": "Attica Gold Company - Dilsukhnagar"
+  },
+  "AGPL079": {
+    "address": "93/4, SRP Koil St N, Pervallure South, Jawahar Nagar, Perambur, Chennai, Tamil Nadu 600082",
+    "fetchedAt": "2026-08-26T13:23:04.825Z",
+    "image": "/images/branches/agpl079.webp",
+    "placeId": "ChIJw25MKlNkUjoRBsjaD1GurO4",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL080": {
+    "address": "Check Post, 382, Chennai - Tiruvallur High Rd, opp. to Jana Small Finance Bank, Gandhi Nagar, Avadi, Tamil Nadu 600054",
+    "fetchedAt": "2026-08-26T13:23:07.377Z",
+    "image": "/images/branches/agpl080.webp",
+    "placeId": "ChIJn-R9cmViUjoRbxOEySwc0eE",
+    "placeName": "Attica Gold Company - Gold Buyers In Chennai Avadi"
+  },
+  "AGPL082": {
+    "address": "Lakshmi Complex, 418 B, Madras Thiruvallur High Rd, opp. to Airtel Showroom, Secretariat Colony, Vivek Nagar, Ambattur, Chennai, Tamil Nadu 600053",
+    "fetchedAt": "2026-08-26T13:23:14.153Z",
+    "image": "/images/branches/agpl082.webp",
+    "placeId": "ChIJq6qq6qhjUjoRVL3eAPxdmcU",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL083": {
+    "address": "331, Ground Floor, 12th Main Road 80 Outer Ring Road, 6th Block, Rajajinagar, Bengaluru, Karnataka 560010",
+    "fetchedAt": "2026-08-26T13:23:17.091Z",
+    "image": "/images/branches/agpl083.webp",
+    "placeId": "ChIJfYcf8lw9rjsRCGQS0h1KNbo",
+    "placeName": "Attica Gold Company - Gold Buyers In Rajajinagar Bangalore"
+  },
+  "AGPL086": {
+    "address": "37, 2nd Floor, Naveen Complex, Bellary Rd, next to SM Silks, Gangenahalli, Dena Bank Colony, Ganganagar, Bengaluru, Karnataka 560006",
+    "fetchedAt": "2026-08-26T13:23:18.445Z",
+    "image": "/images/branches/agpl086.webp",
+    "placeId": "ChIJOwPdwNYXrjsRbXRD6CtlTzI",
+    "placeName": "Attica Gold Company - Gold Buyers In Ganganagar CBI Layout Bangalore"
+  },
+  "AGPL087": {
+    "address": "1st Floor, 78/2, Hosur Rd, opp. : Bus Stop, Signal, Bommanahalli, Bengaluru, Karnataka 560068",
+    "fetchedAt": "2026-08-26T13:23:21.754Z",
+    "image": "/images/branches/agpl087.webp",
+    "placeId": "ChIJXQ8cUwYVrjsRQ77bZzH7FYA",
+    "placeName": "Attica Gold Company - Gold Buyers In Bommanahalli Bangalore"
+  },
+  "AGPL088": {
+    "address": "No.65, S.S.R Arcade, Gandhi Bazaar Main Rd, opposite Venkateswara Sweet House, Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004",
+    "fetchedAt": "2026-08-26T13:23:23.351Z",
+    "image": "/images/branches/agpl088.webp",
+    "placeId": "ChIJzcitjgYVrjsRHdE2Bm-QiFU",
+    "placeName": "Attica Gold Company - Gold Buyers In Gandhi Bazaar"
+  },
+  "AGPL089": {
+    "address": "76-8-11/2, Crombay road, 1st floor, Andhra bank building, Swathi Theatre Rd, Chittinagar, Bhavanipuram, V D Puram, Vijayawada, Andhra Pradesh 520012",
+    "fetchedAt": "2026-08-26T13:23:25.153Z",
+    "image": "/images/branches/agpl089.webp",
+    "placeId": "ChIJ88Tikg0BNjoRYQJ_sxYL2QU",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL091": {
+    "address": "1st Floor, Vijaya Complex, 3-2-(44, Kurnool Rd, near Apsrtc Bustand, Venkateswara Nagar, Ongole, Andhra Pradesh 523001",
+    "fetchedAt": "2026-08-26T13:23:26.337Z",
+    "image": "/images/branches/agpl091.webp",
+    "placeId": "ChIJxeezbOEBSzoRZSr4CvwBJkA",
+    "placeName": "Attica Gold Company - Gold Buyers In Ongole"
+  },
+  "AGPL093": {
+    "address": "Door No.20, 1st floor, 1-46, Main Rd, above mia ny Tanishq, opp. SRMT Admin Block, Salipeta, Rama Rao Peta, Kakinada, Andhra Pradesh 533001",
+    "fetchedAt": "2026-08-26T13:23:28.448Z",
+    "image": "/images/branches/agpl093.webp",
+    "placeId": "ChIJ0YO0EPkpODoREhPYy3uxkrE",
+    "placeName": "Attica Gold Company - Gold Buyers In Kakinada"
+  },
+  "AGPL094": {
+    "address": "58-1-413/2, Road Sivalayam Backside, above DTDC Courier, Nad Junction, Ganesh Nagar, NSTL, Visakhapatnam, Andhra Pradesh 530027",
+    "fetchedAt": "2026-08-26T13:23:30.841Z",
+    "image": "/images/branches/agpl094.webp",
+    "placeId": "ChIJGd2RtB9nOToRL7QtoDUs4R4",
+    "placeName": "Attica Gold Company - NAD Junction"
+  },
+  "AGPL095": {
+    "address": "1St Floor, Hyder Complex Indusland Bank Upstairs, 80 Feet Rd, New LIG Colony, Anna Nagar, Madurai, Sathamangalam, Tamil Nadu 625020",
+    "fetchedAt": "2026-08-26T13:23:31.998Z",
+    "image": "/images/branches/agpl095.webp",
+    "placeId": "ChIJL1qEQEXFADsRx2ja4cP8VJ8",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL096": {
+    "address": "Dr.Vishnuvardhan Rd, opposite to Reliance Fresh, Uttarahalli Hobli, Bengaluru, Karnataka 560061",
+    "fetchedAt": "2026-08-26T13:23:38.796Z",
+    "image": "/images/branches/agpl096.webp",
+    "placeId": "ChIJfwmbJxk_rjsR0dnnfCRIpF4",
+    "placeName": "Attica Gold Company - Gold Buyers In Uttarahalli Bangalore"
+  },
+  "AGPL097": {
+    "address": "79, MM Road, Pulikeshi Nagar, near United Medical Laboratory, next to Richies Hotel, Fraser Town, Bengaluru, Karnataka 560005",
+    "fetchedAt": "2026-08-26T13:23:50.092Z",
+    "image": "/images/branches/agpl097.webp",
+    "placeId": "ChIJf7eobUAXrjsRZCzf21iMlUI",
+    "placeName": "Attica Gold Company - Gold Buyers in Fraser Town Bangalore"
+  },
+  "AGPL099": {
+    "address": "51/A, 1st main road R.B.B Colony, RMS Colony, Bhattarahalli, Vidya Nagar, Krishnarajapuram, Bengaluru, Karnataka 560049",
+    "fetchedAt": "2026-08-26T13:23:51.883Z",
+    "image": "/images/branches/agpl099.webp",
+    "placeId": "ChIJ0at6__cRrjsR2Xf0ZbwfO2c",
+    "placeName": "Attica Gold Company - Gold Buyers in K.R.Puram Bangalore"
+  },
+  "AGPL100": {
+    "address": "2, 1st Floor, Mayura Bakery Lane, Opp: Shree Lakshmi Vaibhav Hotel, Whitefield Main Rd, Whitefield, Bengaluru, Karnataka 560066",
+    "fetchedAt": "2026-08-26T13:23:53.827Z",
+    "image": "/images/branches/agpl100.webp",
+    "placeId": "ChIJX6kePjoNrjsRBuGack4j728",
+    "placeName": "Attica Gold Company - Gold Buyers In Whitefield Bangalore"
+  },
+  "AGPL101": {
+    "address": "SLV complex, #1386, Ward 28 Burugal Mutt Road, near Sangeetha Mobiles, Ijoor, Ramanagara, Karnataka 562159",
+    "fetchedAt": "2026-08-26T13:24:02.724Z",
+    "image": "/images/branches/agpl101.webp",
+    "placeId": "ChIJja_bKj5NrjsRvpQpWWfC9j8",
+    "placeName": "Attica Gold Company - Gold Buyers In Ramanagara"
+  },
+  "AGPL102": {
+    "address": "No.3, Annamalai tower, New, Karur Bypass Rd, Annamalai Nagar, Tiruchirappalli, Tamil Nadu 620018",
+    "fetchedAt": "2026-08-26T13:24:06.241Z",
+    "image": "/images/branches/agpl102.webp",
+    "placeId": "ChIJI-7CMpD1qjsRXIhgFhqiYKU",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL104": {
+    "address": "No 8 101-D Mahatma Gandhi Road, opposite Susheel Jewelry Mart, Hamumanthapuram, Bharathi Nagar, Hosur, Tamil Nadu 635109",
+    "fetchedAt": "2026-08-26T13:24:09.403Z",
+    "image": "/images/branches/agpl104.webp",
+    "placeId": "ChIJvQyLtNNxrjsRBxgrJYwes44",
+    "placeName": "Attica Gold Company - Gold Buyers In Hosur M G Road"
+  },
+  "AGPL106": {
+    "address": "No : 9A, Someswarar, Sannathi St, Valayapettai Agraharam, Kumbakonam, Tamil Nadu 612001",
+    "fetchedAt": "2026-08-26T13:24:11.046Z",
+    "image": "/images/branches/agpl106.webp",
+    "placeId": "ChIJ5TLDkMTNqjsRKdrjQUSHqVs",
+    "placeName": "Attica Gold Company - Gold Buyers In Kumbakonam"
+  },
+  "AGPL113": {
+    "address": "New Bus Stand, No :772, PN Rd, Postal Colony, Srimangal Complex, Tiruppur, Tamil Nadu 641602",
+    "fetchedAt": "2026-08-26T13:24:15.877Z",
+    "image": "/images/branches/agpl113.webp",
+    "placeId": "ChIJVclEasQHqTsRSjZnLvxz9Bs",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL118": {
+    "address": "No : 1420/B'1, 1st Floor, Sathy Rd, near Royal Enfield Showroom, Ganapathy Housing Unit, Athipalayam Pirivu, Sri Laxmi Nagar, Ganapathy, Coimbatore, Tamil Nadu 641006",
+    "fetchedAt": "2026-08-26T13:24:19.510Z",
+    "image": "/images/branches/agpl118.webp",
+    "placeId": "ChIJTbEWRfr7qDsRar9751NH4w0",
+    "placeName": "Attica Gold Company - Ganapathy"
+  },
+  "AGPL119": {
+    "address": "No.282, 1st floor, Doctor Rajendra Prasad Road, 100 Feet Rd, Gandhipuram, Coimbatore, Tamil Nadu 641012",
+    "fetchedAt": "2026-08-26T13:24:20.661Z",
+    "image": "/images/branches/agpl119.webp",
+    "placeId": "ChIJ9ee_IV9ZqDsR_X6IM_5lzy4",
+    "placeName": "Attica Gold Company - Coimbatore 100 Feet Road"
+  },
+  "AGPL120": {
+    "address": "No.693, Bharathi Press Building, Oppanakara St., opposite Saravana Stores, above ICICI Bank, Town Hall, Coimbatore, Tamil Nadu 641001",
+    "fetchedAt": "2026-08-26T13:24:21.733Z",
+    "image": "/images/branches/agpl120.webp",
+    "placeId": "ChIJW_6e-65ZqDsRgaOBl2sdX-g",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL123": {
+    "address": "No : 2E2, Adhiyaman, Bypass Road, Dharmapuri, Tamil Nadu 636701",
+    "fetchedAt": "2026-08-26T13:24:22.670Z",
+    "image": "/images/branches/agpl123.webp",
+    "placeId": "ChIJ4aISbLoXrDsRca2w11ra49c",
+    "placeName": "Attica Gold Company - Gold Buyers In Dharmapuri"
+  },
+  "AGPL124": {
+    "address": "61, Bangalore Rd, Bairappa Colony, New Pet, Krishnagiri, Tamil Nadu 635001",
+    "fetchedAt": "2026-08-26T13:24:25.035Z",
+    "image": "/images/branches/agpl124.webp",
+    "placeId": "ChIJwc8Yvu01rDsR-RbTStLTJQ8",
+    "placeName": "Attica Gold Company - Gold Buyers In Krishnagiri"
+  },
+  "AGPL126": {
+    "address": "No.194/4, Sri Sakthi Nagar, 100 Feet Road Near Jai Nagar Park, metro pillar No.90, Sri Sakthi Nagar, Arumbakkam, Chennai, Tamil Nadu 600106",
+    "fetchedAt": "2026-08-26T13:24:27.828Z",
+    "image": "/images/branches/agpl126.webp",
+    "placeId": "ChIJj_vn1qVhUjoR0dT3Pz4OsFw",
+    "placeName": "Attica Gold Company - Koyambedu"
+  },
+  "AGPL127": {
+    "address": "259, Gowri Jewellers, Opp:, Bharathi Salai, near Rathna Cafe Hotel, near Poorvika Mobiles, Police Quarters, Triplicane, Chennai, Tamil Nadu 600005",
+    "fetchedAt": "2026-08-26T13:24:28.527Z",
+    "image": "/images/branches/agpl127.webp",
+    "placeId": "ChIJ-716hH9nUjoRKc4-DcuNhPw",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL128": {
+    "address": "No : 24, 1st Floor, Front Portion, Rani Arcade, 1st St, Avenue, Ashok Nagar, Chennai, Tamil Nadu 600083",
+    "fetchedAt": "2026-08-26T13:24:38.241Z",
+    "image": "/images/branches/agpl128.webp",
+    "placeId": "ChIJyeU1eg1nUjoReZqKxE48r0Y",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL129": {
+    "address": "krishna camplex rc church, opp. Kanchipuram High Road, roag, J C K Nagar, Chengalpattu, Tamil Nadu 603002",
+    "fetchedAt": "2026-08-26T13:24:39.834Z",
+    "image": "/images/branches/agpl129.webp",
+    "placeId": "ChIJs7P2DXb9UjoRFGeY9Lr_U3k",
+    "placeName": "Attica Gold Company - Gold Buyers In Chengalpattu"
+  },
+  "AGPL130": {
+    "address": "4, 15, opposite Chennai mobile, near KVB Bank, East Kamakoti Nagar, Valasaravakkam, Chennai, Tamil Nadu 600087",
+    "fetchedAt": "2026-08-26T13:24:41.954Z",
+    "image": "/images/branches/agpl130.webp",
+    "placeId": "ChIJoz75yyBhUjoRfM0aNkNkefI",
+    "placeName": "Attica Gold Company - Gold Buyers In Valasaravakkam"
+  },
+  "AGPL131": {
+    "address": "No.1/174, Ground Floor, SH 49, VGP Layout, Palavakkam, Chennai, Tamil Nadu 600041",
+    "fetchedAt": "2026-08-26T13:24:43.109Z",
+    "image": "/images/branches/agpl131.webp",
+    "placeId": "ChIJG4tbwONdUjoRlKpvgcL3E3w",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL137": {
+    "address": "18-1-606A, VV Mahal Rd, opposite lalitha jewellers, Bhavani Nagar, Tirupati, Andhra Pradesh 517501",
+    "fetchedAt": "2026-08-26T13:24:48.626Z",
+    "image": "/images/branches/agpl137.webp",
+    "placeId": "ChIJXZ8p2kFLTToRRC9B3liaejQ",
+    "placeName": "Attica Gold Company - Gold Buyers In Tirupati Bhavani Nagar"
+  },
+  "AGPL138": {
+    "address": "D.No.6-19-9-5, 16th Lane, Lodge Center, Main Road, opposite Indian Oil Petrol Bunk, , Upstairs of Varalakshmi Fancy, Arundelpet, Guntur, Andhra Pradesh 522002",
+    "fetchedAt": "2026-08-26T13:24:49.664Z",
+    "image": "/images/branches/agpl138.webp",
+    "placeId": "ChIJmeZ47XZ1SjoRtyNAyPZfAGA",
+    "placeName": "Attica Gold Company - Gold Buyers In Guntur Arundelpet (Lodge Center)"
+  },
+  "AGPL143": {
+    "address": "Arun Ice Cream Building, Anakepalli Main Road, Kunchevari Street MOP, ICICI Bank, Main Rd, Gavarapalem, Visakhapatnam, Anakapalli, Andhra Pradesh 531001",
+    "fetchedAt": "2026-08-26T13:24:50.629Z",
+    "image": "/images/branches/agpl143.webp",
+    "placeId": "ChIJQWsdfmZxOToRUMcm05hloj0",
+    "placeName": "Attica Gold Company - Gold Buyers In Anakapalle"
+  },
+  "AGPL144": {
+    "address": "above Bank Of Maharashtra, near R.K.Hospital, Chinagantyada, Chaitanya Nagar, Gajuwaka, Visakhapatnam, Gajuwaka, Andhra Pradesh 530026",
+    "fetchedAt": "2026-08-26T13:25:00.237Z",
+    "image": "/images/branches/agpl144.webp",
+    "placeId": "ChIJhdvo3kBpOToRrTAwfFF-178",
+    "placeName": "Attica Gold Company - Gold Buyers In Gajuwaka"
+  },
+  "AGPL145": {
+    "address": "#10-47-7, Main Road, First floor, Opposite Kalyanee Shopping Mall, Gopalapatnam, Simhachalam, Pullambotlapalem, Andhra Pradesh 530027",
+    "fetchedAt": "2026-08-26T13:25:05.777Z",
+    "image": "/images/branches/agpl145.webp",
+    "placeId": "ChIJobnbb6dnOToRhZnk6Z7dxk8",
+    "placeName": "Attica Gold Company - Gold Buyers In Gopalapatnam"
+  },
+  "AGPL146": {
+    "address": "1st floor, Main Signal point, 54-2-51, MVP Double Rd, opp. TVS Showroom, beside Lansum Building, Ambedkar Colony, Isukathota, H B Colony, Visakhapatnam, Andhra Pradesh 530013",
+    "fetchedAt": "2026-08-26T13:25:07.800Z",
+    "image": "/images/branches/agpl146.webp",
+    "placeId": "ChIJO9B3RLxDOToRwDGOp1JP8Qk",
+    "placeName": "Attica Gold Company - Gold Buyers In Isukathota"
+  },
+  "AGPL147": {
+    "address": "SHANMUKHA COMPLEX, Door No. 29-21-36 Eluru Road, Nakkal Road corner, &, Gora Street, Near Vijaya Talkies, Suryaraopeta, Governor Peta, Vijayawada, Andhra Pradesh 520002",
+    "fetchedAt": "2026-08-26T13:25:10.912Z",
+    "image": "/images/branches/agpl147.webp",
+    "placeId": "ChIJJVZIaavvNToR-5Qi64COl34",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL148": {
+    "address": "1-9-1/49, Shop No.2, Sri Sai Complex Opp Vytla Residence, Mayuri Junction Area, Balaji Nagar, Vizianagaram, Andhra Pradesh 535003",
+    "fetchedAt": "2026-08-26T13:25:11.757Z",
+    "image": "/images/branches/agpl148.webp",
+    "placeId": "ChIJf4qXAaLlOzoR4VAnL8vFge0",
+    "placeName": "Attica Gold Company - Gold Buyer In Vizianagaram"
+  },
+  "AGPL149": {
+    "address": "1st Floor, M.G.Tower, K.M.Road, Hanumanthappa circle, MG Rd, Joythinagar, Chikkamagaluru, Karnataka 577101",
+    "fetchedAt": "2026-08-26T13:25:12.730Z",
+    "image": "/images/branches/agpl149.webp",
+    "placeId": "ChIJ8aiGAyXZujsRX2qwu_M2Yms",
+    "placeName": "Attica Gold Company - Gold Buyers In Chikmagalur"
+  },
+  "AGPL150": {
+    "address": "48-14-84/6, Ramatalkies Junction, opposite Subham Prema Hospital, Ramatalkies Area, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530013",
+    "fetchedAt": "2026-08-26T13:25:13.450Z",
+    "image": "/images/branches/agpl150.webp",
+    "placeId": "ChIJ37nx-V1DOToRSaOcMA4EPfE",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL151": {
+    "address": "3-2-369, Saroor Nagar Rd, above Sangeetha Mobiles, Rajyalaxmi Nagar, SBH Colony, L. B. Nagar, Hyderabad, Telangana 500074",
+    "fetchedAt": "2026-08-26T13:25:14.250Z",
+    "image": "/images/branches/agpl151.webp",
+    "placeId": "ChIJqypKet6ZyzsRAjNC2qTcd0A",
+    "placeName": "Attica Gold Company - Gold Buyers In L.B.Nagar"
+  },
+  "AGPL155": {
+    "address": "Ground Floor, Sharadamma Munikalappa Complex, 15/3, Dodda Banaswadi Main Rd, Muniga Layout, Jaibharath Nagar, Sathya Nagar, Maruthi Sevanagar, Bengaluru, Karnataka 560033",
+    "fetchedAt": "2026-08-26T13:25:17.644Z",
+    "image": "/images/branches/agpl155.webp",
+    "placeId": "ChIJ6bYBtOcXrjsRtXfBaI18Yv8",
+    "placeName": "Attica Gold Company - Gold Buyers In Maruthi Seva Nagar Bangalore"
+  },
+  "AGPL159": {
+    "address": "2nd Floor, Bagalur Circle, 2B, Taluk Office Rd, opposite to Krishna Temple, near Bypass circle, Hamumanthapuram, Kamaraj Colony, Hosur, Tamil Nadu 635109",
+    "fetchedAt": "2026-08-26T13:25:18.565Z",
+    "image": "/images/branches/agpl159.webp",
+    "placeId": "ChIJ___vNclwrjsR6KdowrtJdOo",
+    "placeName": "Attica Gold Company - Gold Buyers In Hosur"
+  },
+  "AGPL161": {
+    "address": "ICICI Bank Complex, 4/120, JN Rd, V.M Nagar, Tiruvallur, Tiruvaloor, Tamil Nadu 602001",
+    "fetchedAt": "2026-08-26T13:25:22.165Z",
+    "image": "/images/branches/agpl161.webp",
+    "placeId": "ChIJG6knujmRUjoRL9AZdDY1-Ls",
+    "placeName": "Attica Gold Company - Gold Buyers In Tiruvallur"
+  },
+  "AGPL164": {
+    "address": "No.964, 1st floor, Metro pillar No.691, above kotak Mahindra Bank, Kukatpally Housing Board Colony, Dharma Reddy Colony Phase II, Nizampet, Hyderabad, Telangana 500085",
+    "fetchedAt": "2026-08-26T13:25:24.145Z",
+    "image": "/images/branches/agpl164.webp",
+    "placeId": "ChIJSeQS-EaNyzsR8Gl9j8nE530",
+    "placeName": "Attica Gold Company - Gold Buyers in Nizampet"
+  },
+  "AGPL165": {
+    "address": "2 Oppposite to Mahaankali Temple 1 89, Laxma Reddy Colony Rd, Venkateswara Colony, Vijayapuri Colony, Gaddi annaram, Hyderabad, Telangana 500039",
+    "fetchedAt": "2026-08-26T13:25:33.404Z",
+    "image": "/images/branches/agpl165.webp",
+    "placeId": "ChIJab29RoKZyzsREwY-xSgRiws",
+    "placeName": "Attica Gold Company - Gold Buyers in Uppal"
+  },
+  "AGPL169": {
+    "address": "188/1, 1st Floor, 5th Main Road Naveen Complex, Sahakaranagar Post, Bus Stop, near Byatarayanapura, Park View Layout, Bengaluru, Karnataka 560092",
+    "fetchedAt": "2026-08-26T13:25:36.814Z",
+    "image": "/images/branches/agpl169.webp",
+    "placeId": "ChIJMRLqodYZrjsRu8Ob2H4aems",
+    "placeName": "Attica Gold Company - Gold Buyers In Jakkur Bangalore"
+  },
+  "AGPL170": {
+    "address": "Shankaraiah shetty complex, 1st floor Mc road, Sri Sathyanarayana Swamy Temple St, near Gangamma, beside Shyamala sweets, Mulbagal, Karnataka 563131",
+    "fetchedAt": "2026-08-26T13:27:09.701Z",
+    "image": "/images/branches/agpl170.webp",
+    "placeId": "ChIJm2xeRMqPrTsRAGqSX-VCjQQ",
+    "placeName": "Attica Gold Company - Gold Buyers In Mulbagal"
+  },
+  "AGPL175": {
+    "address": "5/92, Bajanai Koil St, near Inayath mahal, above A1 snacks, cantonment, Chennai, Tamil Nadu 600043",
+    "fetchedAt": "2026-08-26T13:27:11.030Z",
+    "image": "/images/branches/agpl175.webp",
+    "placeId": "ChIJ2Y9-8yZfUjoRYkCHgLwmd7I",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL176": {
+    "address": "No: 84, GST Rd, near by Bus stand, Guduvancheri, Nandivaram-Guduvancheri, Tamil Nadu 603202",
+    "fetchedAt": "2026-08-26T13:27:12.348Z",
+    "image": "/images/branches/agpl176.webp",
+    "placeId": "ChIJpfTr7F_3UjoRyk9ox0NNgyY",
+    "placeName": "Attica Gold Company - Gold Buyers in Guduvanchery"
+  },
+  "AGPL179": {
+    "address": "1st Floor, Amogh Arcade, 8, RBI Layout Main Rd, Kothnur, RBI Layout, JP Nagar 7th Phase, J. P. Nagar, Bengaluru, Karnataka 560078",
+    "fetchedAt": "2026-08-26T13:27:16.253Z",
+    "image": "/images/branches/agpl179.webp",
+    "placeId": "ChIJRao8dMkVrjsRWD7oX_KedUM",
+    "placeName": "Attica Gold Company - Gold Buyers in JP nagar"
+  },
+  "AGPL182": {
+    "address": "S.No.29/2, 1st Floor, HYG Municipal Door No, Ward No 20.Tollanaka, 13460/11, PB Rd, beside Karishma Hotel, Vidyagiri, Dharwad, Karnataka 580001",
+    "fetchedAt": "2026-08-26T13:27:22.122Z",
+    "image": "/images/branches/agpl182.webp",
+    "placeId": "ChIJwY6CwhjTuDsR8P5FKinqXqc",
+    "placeName": "Attica Gold Company - Gold Buyers In Dharwad"
+  },
+  "AGPL189": {
+    "address": "1st Floor, Vidyaranyapura Main Rd, beside liberty showroom, Nanjappa Layout, Chamundeswari Layout, Vidyaranyapura, Bengaluru, Karnataka 560097",
+    "fetchedAt": "2026-08-26T13:27:23.914Z",
+    "image": "/images/branches/agpl189.webp",
+    "placeId": "ChIJhSB4uDsjrjsRSoqBdZlxBB8",
+    "placeName": "Attica Gold Company - Gold Buyers In Vidyaranyapura"
+  },
+  "AGPL190": {
+    "address": "#20, Mahatyagi Laksmidevi Rd, opposite SBI Bank, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034",
+    "fetchedAt": "2026-08-26T13:27:26.255Z",
+    "image": "/images/branches/agpl190.webp",
+    "placeId": "ChIJlbd08pMVrjsROA5o4LU_TMY",
+    "placeName": "Attica Gold Company - Gold Buyers In Koramangala Bangalore"
+  },
+  "AGPL195": {
+    "address": "No.896/11B, 1st Floor, 12 Cross, Sri Srinivasa Temple road, Opp: Metro station, Entrance, opposite Sapthagiri Kalyana Mantapa, Mahalakshmipuram Layout, Mahalakshmi Layout, Bengaluru, Karnataka 560086",
+    "fetchedAt": "2026-08-26T13:27:29.725Z",
+    "image": "/images/branches/agpl195.webp",
+    "placeId": "ChIJ65lo5k09rjsRKi-8DVmjet0",
+    "placeName": "Attica Gold Company - Gold Buyers In Mahalakshmi Layout Bangalore"
+  },
+  "AGPL196": {
+    "address": "H.No:1-12-135, First Floor, Shop No: 04, LIG B-31, opposite to sprit club, AS Rao Nagar, Hyderabad, Secunderabad, Telangana 500062",
+    "fetchedAt": "2026-08-26T13:27:33.123Z",
+    "image": "/images/branches/agpl196.webp",
+    "placeId": "ChIJJZr6xQybyzsRiAoacrSsbrc",
+    "placeName": "Attica Gold Company - Gold Buyers In A.S.Rao Nagar"
+  },
+  "AGPL199": {
+    "address": "D.no 10-682,20-29-6/2 Present D.no 20-29-6 building 1st floor Above coastal bank, Devi Chowk Circle, beside lalitha jewellers, Kambala Cheruvu, Rajamahendravaram, Andhra Pradesh 533105",
+    "fetchedAt": "2026-08-26T13:27:34.350Z",
+    "image": "/images/branches/agpl199.webp",
+    "placeId": "ChIJW5_YecylNzoRmiXz-k5uSX4",
+    "placeName": "Attica Gold Company - Gold Buyers In Rajahmundry Devi chowk"
+  },
+  "AGPL203": {
+    "address": "No.1 KVS Commercial Complex (RAPCMS Compound, GVHR+5R4, SH 1, beside Malabar Gold & Diamonds, Petebeedhi, Mandya, Karnataka 571401",
+    "fetchedAt": "2026-08-26T13:27:35.401Z",
+    "image": "/images/branches/agpl203.webp",
+    "placeId": "ChIJ3e8p5YChrzsR4rBpUFvo7ps",
+    "placeName": "Attica Gold Company - Gold Buyers In Mandya"
+  },
+  "AGPL204": {
+    "address": "15/1 First Floor, Near KR Circle, Near: Bata Showroom, Bus stand, D Devaraj Urs Rd, Subbarayanakere, Near: City, Mysuru, Karnataka 570001",
+    "fetchedAt": "2026-08-26T13:27:49.577Z",
+    "image": "/images/branches/agpl204.webp",
+    "placeId": "ChIJjT-sHn9xrzsROTco0YpJ-fw",
+    "placeName": "Attica Gold Company - Gold Buyers In Mysore 2"
+  },
+  "AGPL207": {
+    "address": "#93/41, 1st Floor Satyanarayanan, Salem Main Road, beside Thangamaliga Jewelers, Raja Nagar, Kallakurichi, Tamil Nadu 606202",
+    "fetchedAt": "2026-08-26T13:27:50.936Z",
+    "image": "/images/branches/agpl207.webp",
+    "placeId": "ChIJzdNMc2RnqzsR9lq0Z1EmRqM",
+    "placeName": "Attica Gold Company - Gold Buyers In Kallakurichi"
+  },
+  "AGPL209": {
+    "address": "Landmark... Krishna sweet 2, S Main Rd, near apposite, Balaji Nagar, Vasan Nagar, Madappuram, Thiruvarur, Tamil Nadu 610001",
+    "fetchedAt": "2026-08-26T13:27:53.071Z",
+    "image": "/images/branches/agpl209.webp",
+    "placeId": "ChIJ54x-2MJHVToR2QR0YOc0xkk",
+    "placeName": "Attica Gold Company - Gold Buyers In Thiruvarur"
+  },
+  "AGPL213": {
+    "address": "No:30A, Kalki krishnamurthi salai, LB Road, Thiruvanmiyur, Adyar, Chennai, Tamil Nadu 600041",
+    "fetchedAt": "2026-08-26T13:28:01.206Z",
+    "image": "/images/branches/agpl213.webp",
+    "placeId": "ChIJV0s_6vRnUjoRXXwkF8ie_fE",
+    "placeName": "Attica Gold Company - Gold Buyers in Chennai Adyar"
+  },
+  "AGPL215": {
+    "address": "Attica Gold Company, S Masi St, opposite to Lalitha Jewelry, Periyar, Madurai Main, Mudurai, Madurai, Tamil Nadu 625001",
+    "fetchedAt": "2026-08-26T13:28:38.453Z",
+    "image": "/images/branches/agpl215.webp",
+    "placeId": "ChIJAz83CDHFADsRQGMLK3RT6rA",
+    "placeName": "Attica Gold Company - Gold Buyers In Madurai South Masi Street"
+  },
+  "AGPL216": {
+    "address": "KPR Plaza Premises, 6-3-883/4/1, Greenlands Rd, Punjagutta Officers Colony, Punjagutta, Hyderabad, Telangana 500082",
+    "fetchedAt": "2026-08-26T13:28:40.563Z",
+    "image": "/images/branches/agpl216.webp",
+    "placeId": "ChIJ22XxsZqRyzsRXLdMHz68HRg",
+    "placeName": "Attica Gold Company - Gold Buyers In Punjagutta"
+  },
+  "AGPL217": {
+    "address": "H.No:1-12-135, First Floor, Shop No: 04, LIG B-31, opposite to sprit club, AS Rao Nagar, Hyderabad, Secunderabad, Telangana 500062",
+    "fetchedAt": "2026-08-26T13:28:41.496Z",
+    "image": "/images/branches/agpl217.webp",
+    "placeId": "ChIJJZr6xQybyzsRiAoacrSsbrc",
+    "placeName": "Attica Gold Company - Gold Buyers In A.S.Rao Nagar"
+  },
+  "AGPL220": {
+    "address": "1st Floor, CG9R+GG3, H.No.1-1-17, Street No. 1, beside Malbar Gold and Diamonds, Kakateeya Nagar, Habsiguda, Hyderabad, Telangana 500007",
+    "fetchedAt": "2026-08-26T13:28:42.626Z",
+    "image": "/images/branches/agpl220.webp",
+    "placeId": "ChIJq8BPq1WTyzsRK5bPjCtBf1E",
+    "placeName": "Attica Gold Company - Gold Buyers In Habsiguda"
+  },
+  "AGPL221": {
+    "address": "No.9-6, 2nd Floor, Opp Bus Depot, Lalitha Nagar, metro station, Konark Theatre Ln, beside Dilsukhnagar, above nandhini Anand tiffens, Gaddiannaram, Vijeta Complex, towards, Dilsukhnagar, Hyderabad, Telangana 500060",
+    "fetchedAt": "2026-08-26T13:28:43.969Z",
+    "image": "/images/branches/agpl221.webp",
+    "placeId": "ChIJ96m3MjOZyzsRHI5Rv6s9Ex4",
+    "placeName": "Attica Gold Company - Gold Buyers in Dilsukhnagar (konark Theatre)"
+  },
+  "AGPL222": {
+    "address": "No.698/P, 670 & 671, KKR Complex, Y Junction, Pragathi Nagar, Kukatpally, Hyderabad, Telangana 500018",
+    "fetchedAt": "2026-08-26T13:28:53.193Z",
+    "image": "/images/branches/agpl222.webp",
+    "placeId": "ChIJdYTTEKCRyzsRmcmF0MkKVik",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL225": {
+    "address": "8-1, 400/48, Gachibowli Road, Galaxy, Deluxe Colony, Janaki Nagar Colony, Toli Chowki, Hyderabad, Telangana 500008",
+    "fetchedAt": "2026-08-26T13:28:59.721Z",
+    "image": "/images/branches/agpl225.webp",
+    "placeId": "ChIJ7bBcT3mXyzsReViUK8tRI5Q",
+    "placeName": "Attica Gold Company - Gold Buyers In Toli Chowki"
+  },
+  "AGPL226": {
+    "address": "Shop No. F, SSR Complex, 4, Gachibowli - Miyapur Rd, Allwyn X Road, Widia Colony, Hafeezpet, Miyapur, Hyderabad, Telangana 500049",
+    "fetchedAt": "2026-08-26T13:29:00.885Z",
+    "image": "/images/branches/agpl226.webp",
+    "placeId": "ChIJNYNXcVqTyzsR8991KVEgSN8",
+    "placeName": "Attica Gold Company - Gold Buyers in Miyapur"
+  },
+  "AGPL228": {
+    "address": "1st Floor, No-1225-1226, 9th Main Rd, near Metro Station, near Vijayanagar Bus Depot, SBI Staff Colony, Hoshalli Extension, Stage 1, Vijayanagar, Bengaluru, Karnataka 560040",
+    "fetchedAt": "2026-08-26T13:29:03.016Z",
+    "image": "/images/branches/agpl228.webp",
+    "placeId": "ChIJpSkUKCE9rjsROlFRrnPB0Rw",
+    "placeName": "Attica Gold Company - Gold Buyers in Vijayanagar, Bangalore"
+  },
+  "AGPL230": {
+    "address": "1st floor, JR Arcade, 43, Ramamurthi Nagar Main Rd, near Channasandra Railway bridge, Dayananda Layout, Mukkutam Nagar, Ramamurthy Nagar, Bengaluru, Karnataka 560016",
+    "fetchedAt": "2026-08-26T13:29:04.719Z",
+    "image": "/images/branches/agpl230.webp",
+    "placeId": "ChIJa9l6fjkRrjsR3KEXrAbXDQU",
+    "placeName": "Attica Gold Company - Gold Buyers in Ramamurthy Nagar"
+  },
+  "AGPL234": {
+    "address": "1st Floor, Palem Papaiah St, above Anand Studio, opposite to Hotel Siva Ram Biryani, Urlagattu Podu, Ganagapeta, Kadapa, Andhra Pradesh 516001",
+    "fetchedAt": "2026-08-26T13:29:36.763Z",
+    "image": "/images/branches/agpl234.webp",
+    "placeId": "ChIJ83P8dexzszsROrRG32b68Ek",
+    "placeName": "Attica Gold Company - Gold Buyers In Kadapa Central Branch"
+  },
+  "AGPL235": {
+    "address": "1st Floor 478, 1st cross, 6th Main Rd, opposite Priyadarshini Grand Hotel, 3rd Block, 3rd Stage 4th Block, 3rd Stage, Basaveshwar Nagar, Bengaluru, Karnataka 560079",
+    "fetchedAt": "2026-08-26T13:29:38.344Z",
+    "image": "/images/branches/agpl235.webp",
+    "placeId": "ChIJjTugeZo9rjsRJJKkG1m_Kh4",
+    "placeName": "Attica Gold Company in Basaveshwara nagara Siddaiah Puranik Road"
+  },
+  "AGPL236": {
+    "address": "First Floor, Vignesh Complex, 114A, Theni Main Rd, Tirumalai Colony, HMS Colony, Kalavasal, Madurai, Tamil Nadu 625016",
+    "fetchedAt": "2026-08-26T13:29:39.180Z",
+    "image": "/images/branches/agpl236.webp",
+    "placeId": "ChIJQYmFbkrPADsRNF4mJlDK4vc",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL237": {
+    "address": "No.4 and 5, 1st floor, SRK NAGAR POST, k No.373, Sinthan Nagar, Bharath Nagar, Manayata Tech Park, Thanisandra, Bengaluru, Karnataka 560077",
+    "fetchedAt": "2026-08-26T13:29:40.178Z",
+    "image": "/images/branches/agpl237.webp",
+    "placeId": "ChIJ1YKOoCoXrjsRUiKBGyZin3M",
+    "placeName": "Attica Gold Company - Gold Buyers In Thanisandra"
+  },
+  "AGPL238": {
+    "address": "1st floor, No.38, MS Ramaiah Rd, next to bank of baroda, Dr.Ambedkar Nagar, Yeswanthpur, Bengaluru, Karnataka 560022",
+    "fetchedAt": "2026-08-26T13:29:43.450Z",
+    "image": "/images/branches/agpl238.webp",
+    "placeId": "ChIJRc4ZigE9rjsRwYrU7_fvp1M",
+    "placeName": "Attica Gold Company - Gold Buyers In Yeshwanthpur 2 Bangalore"
+  },
+  "AGPL239": {
+    "address": "No. 50/9, 1st Floor, Hennur-Bagalur main road, International airport, link road, Indradhanush Layout, Kothanur, Bengaluru, Karnataka 560077",
+    "fetchedAt": "2026-08-26T13:29:48.705Z",
+    "image": "/images/branches/agpl239.webp",
+    "placeId": "ChIJP9_swccZrjsRFLQKr2ib6hA",
+    "placeName": "Attica Gold Company - Gold Buyers in Kothanur"
+  },
+  "AGPL240": {
+    "address": "1st Floor 478, 1st cross, 6th Main Rd, opposite Priyadarshini Grand Hotel, 3rd Block, 3rd Stage 4th Block, 3rd Stage, Basaveshwar Nagar, Bengaluru, Karnataka 560079",
+    "fetchedAt": "2026-08-26T13:29:49.949Z",
+    "image": "/images/branches/agpl240.webp",
+    "placeId": "ChIJjTugeZo9rjsRJJKkG1m_Kh4",
+    "placeName": "Attica Gold Company in Basaveshwara nagara Siddaiah Puranik Road"
+  },
+  "AGPL241": {
+    "address": "1st Floor, No.281, 2nd Main Rd, Ranganathapura, Malleshwaram, Bengaluru, Karnataka 560021",
+    "fetchedAt": "2026-08-26T13:30:50.616Z",
+    "image": "/images/branches/agpl241.webp",
+    "placeId": "ChIJlSJXmCMXrjsR1Jd-OYRfs18",
+    "placeName": "Attica Gold Company - Gold Buyers In Malleshwaram 2 Bangalore"
+  },
+  "AGPL242": {
+    "address": "K.K Palace, No.158, 1st floor, Vignan Nagar Main Rd, Sector B, Vignan Nagar, Basavanagara, Bengaluru, Karnataka 560037",
+    "fetchedAt": "2026-08-26T13:30:51.381Z",
+    "image": "/images/branches/agpl242.webp",
+    "placeId": "ChIJW2rX6D0RrjsRC42X9oUFJFY",
+    "placeName": "Attica Gold Company - Gold Buyers in Vignan Nagar"
+  },
+  "AGPL243": {
+    "address": "No.8, 9, Cauvery Complex, SM Rd, Prashanth Nagar, T. Dasarahalli, Bengaluru, Karnataka 560057",
+    "fetchedAt": "2026-08-26T13:30:55.322Z",
+    "image": "/images/branches/agpl243.webp",
+    "placeId": "ChIJKzRnZlo9rjsRLLjh1ma5kOU",
+    "placeName": "Attica Gold Company - Gold Buyers In Jalahalli 2 Bangalore"
+  },
+  "AGPL244": {
+    "address": "1st Floor, Patel Channappa layout, No.81/82, NH-4, near MES School, Vajarahalli, Jyothi Nagar, Nelamangala Town, Karnataka 562123",
+    "fetchedAt": "2026-08-26T13:30:56.477Z",
+    "image": "/images/branches/agpl244.webp",
+    "placeId": "ChIJJXqorNclrjsRXeI_H8tj6xY",
+    "placeName": "Attica Gold Company | Best Gold Buyers In Nelamangala"
+  },
+  "AGPL245": {
+    "address": "No.6 1st floor 1st cross Tin-factory,Beside Jan aushadhi and opposite to Ugadi cafe resturant, near benniganahalli metro station, Old madras road, FCI, main road, Krishna Reddy Industrial Estate, Dooravani Nagar, Bengaluru, Karnataka 560016",
+    "fetchedAt": "2026-08-26T13:30:57.922Z",
+    "image": "/images/branches/agpl245.webp",
+    "placeId": "ChIJc511ujMRrjsRgV5-3covma0",
+    "placeName": "Attica Gold Company - Gold Buers In Tin factory Bangalore"
+  },
+  "AGPL246": {
+    "address": "1st floor, No. 1099/14 & 15, Sarjapur - Marathahalli Rd, opp. D-Mart, Vinayaka Nagar, Sarjapura, Karnataka 562125",
+    "fetchedAt": "2026-08-26T13:31:47.038Z",
+    "image": "/images/branches/agpl246.webp",
+    "placeId": "ChIJD0VGXEtzrjsRLk5TQ4ftuV8",
+    "placeName": "Attica Gold Company - Gold Buyers In Sarjapur"
+  },
+  "AGPL247": {
+    "address": "No. 16/1, 1st Floor, Sadashiva Madhliar Road, Halasuru, Dodakattappa, Bengaluru, Karnataka 560008",
+    "fetchedAt": "2026-08-26T13:31:51.549Z",
+    "image": "/images/branches/agpl247.webp",
+    "placeId": "ChIJ8-2VxcQXrjsR6EdR9NijLw4",
+    "placeName": "Attica Gold Company - Gold Buyers In Ulsoor"
+  },
+  "AGPL248": {
+    "address": "Harshith Complex, 6/3, Ground Floor, 2nd Cross, Begur Rd, Hongasandra, Bengaluru, Karnataka 560068",
+    "fetchedAt": "2026-08-26T13:31:52.527Z",
+    "image": "/images/branches/agpl248.webp",
+    "placeId": "ChIJA4J4WhcVrjsRbGjOwZeU_y4",
+    "placeName": "Attica Gold Company - Gold Buyers In Hongasandra"
+  },
+  "AGPL249": {
+    "address": "3rd Floor, 44/2, Old Madras Rd, Chikkabasavanapura, Krishnarajapuram, Bengaluru, Karnataka 560036",
+    "fetchedAt": "2026-08-26T13:31:53.398Z",
+    "image": "/images/branches/agpl249.webp",
+    "placeId": "ChIJC_HudDsRrjsRsCgnGJpmtnk",
+    "placeName": "Attica Gold Company - Gold Buyers In KR Puram Old madras road"
+  },
+  "AGPL250": {
+    "address": "1st Floor, Samyukta Karnataka Building, Koppikar Rd, Dajiban Peth, Kamaripeth, New Hubli, Hubballi, Karnataka 580028",
+    "fetchedAt": "2026-08-26T13:31:54.122Z",
+    "image": "/images/branches/agpl250.webp",
+    "placeId": "ChIJ5YOvu0LXuDsRFGB8UOktfyU",
+    "placeName": "Attica Gold Company - Gold Buyers In Hubli"
+  },
+  "AGPL251": {
+    "address": "1st Floor, Pitambari Nivas, No.18, Gokul Rd, Nehru Nagar, Hubballi, Karnataka 580030",
+    "fetchedAt": "2026-08-26T13:31:55.263Z",
+    "image": "/images/branches/agpl251.webp",
+    "placeId": "ChIJY7T6_uDXuDsRhH_gaNlJWfg",
+    "placeName": "Attica Gold Company - Gold Buyers In Hubli Airport Road"
+  },
+  "AGPL252": {
+    "address": ": No. 65, 1st floor, Shop, D & E, Arcot Rd, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+    "fetchedAt": "2026-08-26T13:31:59.866Z",
+    "image": "/images/branches/agpl252.webp",
+    "placeId": "ChIJRw6fkbVhUjoRSZOIefFC2dA",
+    "placeName": "Attica Gold Company -Porur Chennai"
+  },
+  "AGPL253": {
+    "address": "1st Floor, Sarojammal Complex, 29/5A, Medavakkam Main Rd, Kumaran Nagar, Keelkattalai, Chennai, Tamil Nadu 600117",
+    "fetchedAt": "2026-08-26T13:32:02.278Z",
+    "image": "/images/branches/agpl253.webp",
+    "placeId": "ChIJNZOPYOVfUjoRrnWUQ6Gac5M",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL254": {
+    "address": "No. 4/343, 2nd Floor, Old Mahabalipuram Road, PO, Judges Colony, Nehru Nagar, Kottivakkam, Chennai, Tamil Nadu 600041",
+    "fetchedAt": "2026-08-26T13:32:08.895Z",
+    "image": "/images/branches/agpl254.webp",
+    "placeId": "ChIJa3gxIaVdUjoR1yvCHhLORWc",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL255": {
+    "address": "Attica Gold Company, S Masi St, opposite to Lalitha Jewelry, Periyar, Madurai Main, Mudurai, Madurai, Tamil Nadu 625001",
+    "fetchedAt": "2026-08-26T13:32:10.515Z",
+    "image": "/images/branches/agpl255.webp",
+    "placeId": "ChIJAz83CDHFADsRQGMLK3RT6rA",
+    "placeName": "Attica Gold Company - Gold Buyers In Madurai South Masi Street"
+  },
+  "AGPL256": {
+    "address": "New No. 789, 427-A, Poonamallee High Rd, SBI Officers Colony, Arumbakkam, Chennai, Tamil Nadu 600106",
+    "fetchedAt": "2026-08-26T13:32:16.917Z",
+    "image": "/images/branches/agpl256.webp",
+    "placeId": "ChIJ_8d7VzBnUjoRBHrsuS1CJ-k",
+    "placeName": "Attica Gold Company - Gold Buyers In Arumbakkam"
+  },
+  "AGPL257": {
+    "address": "No 18, P R S Tower, Kumaran Rd, near Siva Textiles, Kannipiran Colony, Binny Compound, Tiruppur, Tamil Nadu 641601",
+    "fetchedAt": "2026-08-26T13:32:18.203Z",
+    "image": "/images/branches/agpl257.webp",
+    "placeId": "ChIJQQAAACQEqTsRVbr8OfE7kjI",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL258": {
+    "address": "SVBS Complex, Ground Floor, New Mico Main Road, Post, Lavakusha Nagar, Pragathi Nagar, Electronic City, Bengaluru, Karnataka 560100",
+    "fetchedAt": "2026-08-26T13:32:23.624Z",
+    "image": "/images/branches/agpl258.webp",
+    "placeId": "ChIJL-HWl6xtrjsR3aUaoDug9kA",
+    "placeName": "Attica Gold Company - Hosa Road SVBS Complex ."
+  },
+  "AGPL260": {
+    "address": "156/267, Sathy Rd, Thiruvannamail Nagar, Saravanampatti, Coimbatore, Tamil Nadu 641035",
+    "fetchedAt": "2026-08-26T13:32:25.070Z",
+    "image": "/images/branches/agpl260.webp",
+    "placeId": "ChIJh2rVf2P3qDsRcCQsz-YY7YQ",
+    "placeName": "Attica Gold Company - Gold Buyers In Saravanampatti Coimbatore"
+  },
+  "AGPL261": {
+    "address": "Sidde Gowda Complex, ground floor Door No. 2765, bearing CH -20, Sub No. 2765/A, CH 20/A, Chamaraja Mohalla, near Railway Gate Road, K.G Koppal, Saraswathipuram, Mysuru, Karnataka 570009",
+    "fetchedAt": "2026-08-26T13:32:32.398Z",
+    "image": "/images/branches/agpl261.webp",
+    "placeId": "ChIJzx_xjd97rzsRD8miSWfZUq8",
+    "placeName": "Attica Gold Company - Gold Buyers In Saraswathipuram"
+  },
+  "AGPL262": {
+    "address": "1st floor, No. 215, Nagarabhavi Main Rd, 2nd Block, Govindaraja Nagar Ward, Anubhav Nagar, Nagarbhavi, Bengaluru, Karnataka 560072",
+    "fetchedAt": "2026-08-26T13:32:38.471Z",
+    "image": "/images/branches/agpl262.webp",
+    "placeId": "ChIJqz_jtjE9rjsRjOx298VMAuk",
+    "placeName": "Attica Gold Company - Gold Buyers In Nagarbhavi Bangalore"
+  },
+  "AGPL263": {
+    "address": "137/1 , 1st floor, next to reliance house , hessarghatta road , tumkur main road, post, 8th mile, T. Dasarahalli, Bengaluru, Karnataka 560057",
+    "fetchedAt": "2026-08-26T13:32:45.465Z",
+    "image": "/images/branches/agpl263.webp",
+    "placeId": "ChIJka1N-Bk9rjsRq1yYcS7e-iw",
+    "placeName": "Attica Gold Company - Gold Buyers In 8th MILE"
+  },
+  "AGPL264": {
+    "address": "First Floor, No.24, Main Road, opp. to Govt High School, Varthur, Bengaluru, Karnataka 560087",
+    "fetchedAt": "2026-08-26T13:32:49.704Z",
+    "image": "/images/branches/agpl264.webp",
+    "placeId": "ChIJZXdvQlMNrjsRh571bxcNCbg",
+    "placeName": "Attica Gold Company - Gold Buyers in Varthur"
+  },
+  "AGPL265": {
+    "address": "No.241/127/128, 3rd floor, Shivashree Arcade, Doddanna Industry, 127/128, Cross, near Dairy Stop, Doddanna Industrial estste, Hegganahalli, Bengaluru, Karnataka 560091",
+    "fetchedAt": "2026-08-26T13:32:55.248Z",
+    "image": "/images/branches/agpl265.webp",
+    "placeId": "ChIJ58D3LvY9rjsRKFBCmBwkUi8",
+    "placeName": "Attica Gold Company Gold Buyers In Peenya Hegganahalli"
+  },
+  "AGPL266": {
+    "address": "Magadi Main Rd, opposite Ravinandan palace, Sridevi Nagar, Kempegowdanagar, Byadarahalli, Bengaluru, Karnataka 560091",
+    "fetchedAt": "2026-08-26T13:33:54.319Z",
+    "image": "/images/branches/agpl266.webp",
+    "placeId": "ChIJW_yq8-M9rjsRPWU7NRLVe0A",
+    "placeName": "Attica Gold Company - Gold Buyers In Sunkadakatte (Sridevi Nagar)"
+  },
+  "AGPL267": {
+    "address": "2, 1st Floor, Mayura Bakery Lane, Opp: Shree Lakshmi Vaibhav Hotel, Whitefield Main Rd, Whitefield, Bengaluru, Karnataka 560066",
+    "fetchedAt": "2026-08-26T13:33:55.883Z",
+    "image": "/images/branches/agpl267.webp",
+    "placeId": "ChIJX6kePjoNrjsRBuGack4j728",
+    "placeName": "Attica Gold Company - Gold Buyers In Whitefield Bangalore"
+  },
+  "AGPL268": {
+    "address": "1st floor, Apple city, No.109/11, Whitefield - Hoskote Rd, Chaitanya Ananya, Seegehalli, Krishnarajapuram, Bengaluru, Shigehalli, Karnataka 560067",
+    "fetchedAt": "2026-08-26T13:33:58.186Z",
+    "image": "/images/branches/agpl268.webp",
+    "placeId": "ChIJS-_oWBIPrjsRNOKb5mQsAzs",
+    "placeName": "Attica Gold Company - Gold Buyers In Kadugodi"
+  },
+  "AGPL269": {
+    "address": "First Floor, No.22-AB, Kamarajar St, opp. Joyalukas, near IOB Bank, Thiruveethipallam, Kanchipuram, Tamil Nadu 631501",
+    "fetchedAt": "2026-08-26T13:33:58.986Z",
+    "image": "/images/branches/agpl269.webp",
+    "placeId": "ChIJP5B3QvjCUjoR3gvVh3O1NT4",
+    "placeName": "Attica Gold Company - Gold Buyers In Kanchipuram"
+  },
+  "AGPL270": {
+    "address": "krishna camplex rc church, opp. Kanchipuram High Road, roag, J C K Nagar, Chengalpattu, Tamil Nadu 603002",
+    "fetchedAt": "2026-08-26T13:33:59.791Z",
+    "image": "/images/branches/agpl270.webp",
+    "placeId": "ChIJs7P2DXb9UjoRFGeY9Lr_U3k",
+    "placeName": "Attica Gold Company - Gold Buyers In Chengalpattu"
+  },
+  "AGPL271": {
+    "address": "No: 13, W Raja St, near Komathi Silks & Sarees, Nellukara st, Kanchipuram, Tamil Nadu 631502",
+    "fetchedAt": "2026-08-26T13:34:04.438Z",
+    "image": "/images/branches/agpl271.webp",
+    "placeId": "ChIJvyjOb0LDUjoROM5EbzJaJV8",
+    "placeName": "Attica Gold Company - Gold Buyers In KANCHIPURAM 2"
+  },
+  "AGPL272": {
+    "address": "No.38, 1st Floor, GST Road, Jawaharlal Nehru Road, opposite Sarvana Gold Palace, Kadaperi, Tambaram, Chennai, Tamil Nadu 600045",
+    "fetchedAt": "2026-08-26T13:34:05.245Z",
+    "image": "/images/branches/agpl272.webp",
+    "placeId": "ChIJSV4lH3JfUjoRbigPqhmcoOA",
+    "placeName": "Attica Gold Company - Gold Buyers in Tambaram"
+  },
+  "AGPL273": {
+    "address": "1st Floor, Sarojammal Complex, 29/5A, Medavakkam Main Rd, Kumaran Nagar, Keelkattalai, Chennai, Tamil Nadu 600117",
+    "fetchedAt": "2026-08-26T13:34:06.069Z",
+    "image": "/images/branches/agpl273.webp",
+    "placeId": "ChIJNZOPYOVfUjoRrnWUQ6Gac5M",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL274": {
+    "address": "8/3, Kumarasamy Nagar, Agathiyar Nagar, Anna Nagar, Kumarasamy Nagar, Ramakrishnapuram, Villivakkam, Chennai, Tamil Nadu 600049",
+    "fetchedAt": "2026-08-26T13:34:07.306Z",
+    "image": "/images/branches/agpl274.webp",
+    "placeId": "ChIJbeUKI3BlUjoRKkf85SkKL1c",
+    "placeName": "Attica Gold Company - Gold Buyers In VILLIVAKKAM"
+  },
+  "AGPL275": {
+    "address": "160 B, Rajiv Gandhi Salai, opp. Arvind Theatre, Karapakkam, Chennai, Tamil Nadu 600097",
+    "fetchedAt": "2026-08-26T13:34:11.567Z",
+    "image": "/images/branches/agpl275.webp",
+    "placeId": "ChIJw8HAyiddUjoRFNwCagExj2E",
+    "placeName": "Attica Gold Company - Gold Buyers In Sholinganallur"
+  },
+  "AGPL276": {
+    "address": "1st floor, No 1399, Post, opp. to Ranganatha Bar, Sahakar Nagar, Kodigehalli, Bengaluru, Karnataka 560092",
+    "fetchedAt": "2026-08-26T13:34:15.709Z",
+    "image": "/images/branches/agpl276.webp",
+    "placeId": "ChIJUeBoa7YZrjsR_YdafLukKCU",
+    "placeName": "Attica Gold Company _ Gold Buyers In Kodigehalli"
+  },
+  "AGPL277": {
+    "address": ": 132, GST Rd, Rattinam, Kinar, Chengalpattu, Tamil Nadu 603001",
+    "fetchedAt": "2026-08-26T13:34:21.498Z",
+    "image": "/images/branches/agpl277.webp",
+    "placeId": "ChIJozCNbwf9UjoRJubqEE0RKLA",
+    "placeName": "Attica Gold Company - Gold Buyers In Chengalpattu GST Road"
+  },
+  "AGPL278": {
+    "address": "No. 4/343, 2nd Floor, Old Mahabalipuram Road, PO, Judges Colony, Nehru Nagar, Kottivakkam, Chennai, Tamil Nadu 600041",
+    "fetchedAt": "2026-08-26T13:34:22.839Z",
+    "image": "/images/branches/agpl278.webp",
+    "placeId": "ChIJa3gxIaVdUjoR1yvCHhLORWc",
+    "placeName": "Attica Gold Company"
+  },
+  "AGPL279": {
+    "address": "Meenakshi Mission hospital, 162/2b, Ring Road, Uthangudi, Madurai, Tamil Nadu 625107",
+    "fetchedAt": "2026-08-26T13:34:26.118Z",
+    "image": "/images/branches/agpl279.webp",
+    "placeId": "ChIJ4SoacHvFADsRs3t5_jnWwgA",
+    "placeName": "Attica Gold Company - Gold Buyers In Uthangudi Ring Road Madurai"
+  }
+}

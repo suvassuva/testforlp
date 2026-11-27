@@ -1,0 +1,41 @@
+build
+dist / media
+node_modules
+.DS_Store
+.env
+client_secret_*.json
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Payload default media upload directory
+public/media/
+
+# Migrated WordPress media (~1.5GB) — copied to the server directly, not via git
+public/wp-content/
+
+public/sitemap*.xml
+migration-reports/
+migration-backups/
+/docs/*
+!/docs/admin-security.md
+/tmp/
+
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Database backups and private uploads must never be committed
+backups/
+*.dump
+*.sql.gz
+private/
+public/ekyc/
+
+# Daily blog auto-publish state (server only)
+/.blog-auto-publish/

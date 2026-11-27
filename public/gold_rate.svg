@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1820 960" role="img" aria-labelledby="title description">
+  <title id="title">Attica gold rate ornamental plaque</title>
+  <desc id="description">A cream ornamental plaque with an Attica gold border.</desc>
+  <defs>
+    <linearGradient id="plaque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="0.52" stop-color="#fff8ed"/>
+      <stop offset="1" stop-color="#f7ead9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7d77d"/>
+      <stop offset="0.32" stop-color="#d99b2b"/>
+      <stop offset="0.68" stop-color="#9e6412"/>
+      <stop offset="1" stop-color="#edc35c"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#4a1608" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <path
+    d="M910.46 880.06c64.87-120.48 163.75-95.54 550.86-51.07 44.98 5.16 84.42-30.01 84.42-75.28v-53.76c92.19 17.68 177.68-52.98 177.68-146.85v-68.98c0-93.87-85.49-164.52-177.68-146.84v-53.77c0-208.81-509.96 106.4-635.28-126.35-124.76 231.69-635.28-82.1-635.28 126.35v53.77c-92.19-17.68-177.69 52.97-177.69 146.84v68.98c0 93.87 85.5 164.53 177.69 146.85v53.76c0 45.27 39.44 80.44 84.41 75.28 387.55-44.52 486.2-69.02 550.87 51.07Z"
+    fill="url(#plaque)"
+    stroke="url(#gold)"
+    stroke-width="24"
+    stroke-linejoin="round"
+    filter="url(#shadow)"
+  />
+</svg>

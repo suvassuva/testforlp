@@ -1,0 +1,33 @@
+# robots.txt for https://www.atticagoldcompany.com/
+# Updated: 2026-11-14 (Next.js site; WordPress-era rules removed)
+
+User-agent: *
+Allow: /
+# Next.js page assets and optimised images must stay crawlable so pages render
+Allow: /_next/
+# Private and transactional areas
+Disallow: /api/
+Disallow: /auth/
+Disallow: /dashboard
+Disallow: /login
+Disallow: /register
+Disallow: /my/
+Disallow: /profile
+Disallow: /change-password
+Disallow: /checkout
+Disallow: /orders/
+Disallow: /search
+Disallow: /next/
+# Tracking and filter parameters create duplicate URLs
+Disallow: /*?*utm_
+Disallow: /*?*gclid=
+Disallow: /*?*fbclid=
+Disallow: /*?*ref=
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+# Old WordPress paths that no longer exist
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+
+Sitemap: https://www.atticagoldcompany.com/sitemap.xml
